@@ -674,7 +674,7 @@ footer{background:#3A010A;border-top:0}
   .contact-item .ico{width:34px;height:34px;flex:0 0 34px}
   .contact-item b{font-size:.82rem}.contact-item small{font-size:.68rem}
 }
-.faq-more{display:none}
+@media (min-width:761px){.faq-more{display:none}}
 @media (max-width:760px){
   #pricing .bill-switch{margin-top:6px;margin-bottom:6px}
   #pricing .sec-head p{display:none}
