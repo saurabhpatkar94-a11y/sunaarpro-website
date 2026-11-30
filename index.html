@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
@@ -603,14 +603,14 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
     document.querySelectorAll('.bill-switch button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.period === p); });
     document.querySelectorAll('#pricing .price[data-m]').forEach(function(el){
       var v = +el.dataset[p];
-      el.innerHTML = v === 0 ? '₹0 <small>forever</small>' : inr(v) + ' <small>/ ' + UNIT[p] + '</small>';
+      el.innerHTML = v === 0 ? '₹0 <small>forever</small>' : inr(v) + ' <small>+ 18% GST / ' + UNIT[p] + '</small>';
     });
     document.querySelectorAll('#pricing .per[data-m]').forEach(function(el){
       var m = +el.dataset.m, y = +el.dataset.y, t = +el.dataset.t;
       if (m === 0) { el.textContent = 'No payment, no card. Upgrade any time.'; return; }
-      el.textContent = p === 'm' ? inr2(m * 1.18) + ' with GST · ' + inr(m * 12) + ' a year'
-        : p === 'y' ? 'About ' + inr(y / 12) + '/month · saves ' + inr(m * 12 - y)
-        : 'About ' + inr(t / 36) + '/month · saves ' + inr(m * 36 - t) + ' · price locked';
+      el.textContent = p === 'm' ? inr2(m * 1.18) + ' a month with GST'
+        : p === 'y' ? inr2(y * 1.18) + ' with GST · about ' + inr(y / 12) + '/month before GST · saves ' + inr(m * 12 - y)
+        : inr2(t * 1.18) + ' with GST · about ' + inr(t / 36) + '/month before GST · saves ' + inr(m * 36 - t) + ' · price locked';
     });
     document.querySelectorAll('.girvi-price').forEach(function(el){ el.textContent = inr(+el.dataset[p]) + ' / ' + UNIT[p]; });
   }

@@ -716,3 +716,4 @@ footer{background:#3A010A;border-top:0}
   .dev-art{height:150px}
 }
 @media (max-width:760px){.devices{padding-top:40px}}
+#pricing .price small{display:block;line-height:1.4;margin-top:2px}
