@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
@@ -65,6 +65,110 @@
 </section>
 
 <!-- DEVICES -->
+<section id="pricing" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Simple pricing</span>
+      <h2>A plan for every counter</h2>
+      <p>Start free and upgrade when you're ready. Pay monthly, yearly (2 months free), or for 3 years at once and save about 25% with the price locked.</p>
+    </div>
+    <div class="bill-switch reveal" role="group" aria-label="Billing period">
+      <button type="button" data-period="m" aria-pressed="true">Monthly</button>
+      <button type="button" data-period="y" aria-pressed="false">Yearly <span>2 months free</span></button>
+      <button type="button" data-period="t" aria-pressed="false">3 Years <span>Save 25%</span></button>
+    </div>
+    <div class="dev-pick reveal">
+      <p class="dp-q">How many devices will you use?</p>
+      <div class="dp-row">
+        <button type="button" class="dp-btn" data-step="-1" aria-label="Fewer devices">−</button>
+        <span class="dp-n" id="devCount">1</span>
+        <button type="button" class="dp-btn" data-step="1" aria-label="More devices">+</button>
+      </div>
+      <p class="dp-note">Phones, tablets, Windows PCs or POS machines. Pro, Business and Premium include 2, Basic includes 1; each extra device is ₹29/month (₹290/year).</p>
+    </div>
+    <div class="plans five">
+      <div class="plan reveal">
+        <span class="tag tag-plain">Forever</span>
+        <h3>Free</h3>
+        <p class="for">New or very small shop getting started</p>
+        <div class="price" data-m="0" data-y="0" data-t="0"></div><div class="per" data-m="0" data-y="0" data-t="0"></div>
+        <ul><li>1 device</li><li>Up to 50 bills a month, 50 stock items</li><li>New Sale, Quick Gold/Silver bills, Tax Invoice</li><li>Unlimited estimates, GST invoices with HUID</li><li>Customers, gold rates, daily report</li><li>Thermal &amp; A4 printing, barcode scanner</li><li>Data saved on your device</li></ul>
+        <a class="btn btn-maroon" href="#contact">Start free</a>
+      </div>
+      <div class="plan reveal">
+        <h3>Basic</h3>
+        <p class="for">Small shop with one billing counter</p>
+        <div class="price" data-m="249" data-y="2490" data-t="6690"></div><div class="per" data-m="249" data-y="2490" data-t="6690"></div>
+        <ul><li>1 device included — add more for ₹29/month each</li><li>Unlimited bills &amp; stock</li><li>Everything in the Free plan, with no limits</li><li>Udhar khata, cash book, quotations</li><li>GST return (GSTR-1 / 3B), BIS register</li><li>Old Gold / Silver Bill, URD exchange</li><li>Monthly, yearly &amp; custom reports</li></ul>
+        <a class="btn btn-maroon" href="#contact">Get started</a>
+      </div>
+      <div class="plan best reveal">
+        <span class="tag">Most shops</span>
+        <h3>Pro</h3>
+        <p class="for">Busy shop with more counters</p>
+        <div class="price" data-inc="2" data-m="399" data-y="3990" data-t="10790"></div><div class="per" data-inc="2" data-m="399" data-y="3990" data-t="10790"></div>
+        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Basic</li><li>Girvi Khata</li><li>Sale Returns, exchange &amp; credit notes</li><li>Cloud sync &amp; backup</li><li>Bills &amp; reports on WhatsApp</li><li>Barcode labels, data import</li><li>Advance booking, job work, schemes, karigar</li></ul>
+        <a class="btn btn-gold" href="#contact">Get started</a>
+      </div>
+      <div class="plan reveal">
+        <h3>Business</h3>
+        <p class="for">Bigger shop, staff, or more than one outlet</p>
+        <div class="price" data-inc="2" data-m="599" data-y="5990" data-t="16190"></div><div class="per" data-inc="2" data-m="599" data-y="5990" data-t="16190"></div>
+        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Pro</li><li>Wholesale metal account: tunch, metal payments, bhav cut</li><li>Several shops in one account</li><li>Staff &amp; payroll</li><li>P&amp;L, balance sheet, ledger, vouchers, Tally export</li><li>Priority support &amp; setup help</li><li class="soon">Coming soon: staff logins, auto WhatsApp reminders, RFID</li></ul>
+        <a class="btn btn-maroon" href="#contact">Get started</a>
+      </div>
+      <div class="plan reveal">
+        <span class="tag tag-plain">With Sunaar Sathi</span>
+        <h3>Premium</h3>
+        <p class="for">Shops that want their customers on an app</p>
+        <div class="price" data-inc="2" data-m="799" data-y="7990" data-t="21590"></div><div class="per" data-inc="2" data-m="799" data-y="7990" data-t="21590"></div>
+        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Business</li><li><b>Sunaar Sathi customer app</b> — your rates, jewellery, offers, and each customer's bills &amp; schemes on their phone</li></ul>
+        <a class="btn btn-maroon" href="#sathi">See Sunaar Sathi</a>
+      </div>
+    </div>
+    <div class="plan-dots" aria-hidden="true"></div>
+    <p class="swipe-hint">Swipe to see all 5 plans →</p>
+
+    <div class="girvi-plan reveal">
+      <div class="gp-left">
+        <span class="gp-eyebrow">Only do girvi?</span>
+        <h3>Girvi plan</h3>
+        <p class="gp-for">For money-lending shops that only do girvi. 1 device included.</p>
+        <div class="price" data-m="299" data-y="2990" data-t="8090"></div><div class="per" data-m="299" data-y="2990" data-t="8090"></div>
+        <a class="btn btn-gold" href="#contact">Choose Girvi plan</a>
+      </div>
+      <ul class="gp-list">
+        <li>Complete Girvi Khata — unlimited girvi</li>
+        <li>KYC: customer photo &amp; signature, 3 photos per item</li>
+        <li>Simple or compound interest, grace days, minimum months</li>
+        <li>Payments, top-up, renew, part release, release, forfeit</li>
+        <li>Receipts with signature, packet labels, receipts on WhatsApp</li>
+        <li>Overdue, At-risk and Due-soon lists</li>
+        <li>Loans &amp; payments by cash, UPI or bank (NEFT / RTGS)</li>
+        <li>Customers, Cash Book, interest calculator, cloud backup</li>
+        <li class="gp-more"><button type="button">See everything included ▾</button></li>
+        <li class="gp-note">No billing, stock or GST invoices — Pro includes Girvi Khata plus everything else.</li>
+      </ul>
+    </div>
+
+    <details class="compare reveal">
+      <summary>Compare every feature</summary>
+      <div class="compare-box">
+        <table>
+          <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Basic</th><th scope="col" class="pick">Pro</th><th scope="col">Business</th><th scope="col">Premium</th></tr></thead>
+          <tbody id="compareRows"></tbody>
+        </table>
+      </div>
+    </details>
+
+    <div class="plan-notes reveal">
+      <div><b>Missed a renewal?</b> 7 days of grace, then your shop moves to the Free plan. Your data is never deleted.</div>
+      <div><b>Every plan:</b> free setup, free updates, help guides on every screen.</div>
+    </div>
+    <p class="note">Prices in Indian rupees, per shop, excluding 18% GST. 3-year plans are paid upfront with the price locked. "Coming soon" features are added to the listed plans at no extra cost.</p>
+  </div>
+</section>
+
 <section class="devices" id="devices">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -225,30 +329,47 @@
       <p>Sunaar Sathi is a free app for your customers. They type your Shop ID once, and your shop opens with your name and logo: today's rates, your jewellery, your offers, and their own bills and schemes. Everything comes straight from Sunaar Pro. You don't type anything twice.</p>
     </div>
 
-    <div class="sathi-phones reveal" aria-label="Sunaar Sathi app screens">
-      <figure><div class="sp-frame"><img src="assets/sathi-rates.webp" alt="Sunaar Sathi: today's gold rates of the jeweller" loading="lazy" width="750" height="1554"></div><figcaption><b>Today's rates</b><span>Updated from your shop automatically</span></figcaption></figure>
-      <figure><div class="sp-frame"><img src="assets/sathi-jewellery.webp" alt="Sunaar Sathi: jewellery catalogue with photos and prices" loading="lazy" width="750" height="1554"></div><figcaption><b>Your jewellery</b><span>Photos, weight and price</span></figcaption></figure>
-      <figure><div class="sp-frame"><img src="assets/sathi-offers.webp" alt="Sunaar Sathi: offers and saving schemes" loading="lazy" width="750" height="1554"></div><figcaption><b>Offers &amp; schemes</b><span>Customers join on WhatsApp</span></figcaption></figure>
-      <figure><div class="sp-frame"><img src="assets/sathi-account.webp" alt="Sunaar Sathi: customer's schemes, orders and bills" loading="lazy" width="750" height="1554"></div><figcaption><b>My account</b><span>Schemes, orders, bills, points</span></figcaption></figure>
-      <figure><div class="sp-frame"><img src="assets/sathi-bill.webp" alt="Sunaar Sathi: a bill opened by the customer" loading="lazy" width="750" height="1554"></div><figcaption><b>Every bill</b><span>View &amp; download the PDF</span></figcaption></figure>
+    <div class="sv-how reveal">
+      <h3>How it works, in 3 steps</h3>
+      <div class="sv-steps">
+        <figure class="sv-step"><span class="sv-num">1</span><div class="sv-shot"><img src="assets/sathi-publish.webp" alt="Sunaar Pro: your Shop ID and the Publish button" loading="lazy" width="640" height="310"></div><figcaption><b>You press Publish in Sunaar Pro</b>Your shop gets its own Shop ID (like SL2481). Rates, jewellery and offers go to the app.</figcaption></figure>
+        <figure class="sv-step"><span class="sv-num">2</span><div class="sv-shot"><img src="assets/sathi-sathiid.webp" alt="Sunaar Pro: the customer's Shop ID and Sathi ID shown big" loading="lazy" width="384" height="370"></div><figcaption><b>Every customer gets a Sathi ID</b>It's printed on every bill. Tap it in Sunaar Pro to show it big to the customer.</figcaption></figure>
+        <figure class="sv-step"><span class="sv-num">3</span><div class="sv-shot sv-phone"><div class="sp-frame"><img src="assets/sathi-login.webp" alt="Sunaar Sathi: customer logs in with Sathi ID and mobile" loading="lazy" width="750" height="1554"></div></div><figcaption><b>The customer opens Sunaar Sathi</b>They type your Shop ID, then their Sathi ID and mobile number. Their account opens.</figcaption></figure>
+      </div>
     </div>
-    <p class="sathi-note">Real screens from the Sunaar Sathi app, shown with a demo shop.</p>
 
-    <div class="sathi-feat-head reveal">
-      <h3>Every feature, explained</h3>
-      <p>What your customer sees in the app, and what it does for your shop.</p>
-    </div>
-    <div class="sathi-feats">
-      <div class="sf reveal"><span class="sf-n">01</span><h4>Your shop, your name</h4><p>The customer types your Shop ID (like SJ4821) once. From then on the app opens with your shop's name and logo. They can even add your logo as an icon on their phone's home screen.</p><p class="sf-why"><b>For you:</b> your brand sits on the customer's phone, not a marketplace's.</p></div>
-      <div class="sf reveal"><span class="sf-n">02</span><h4>Today's gold &amp; silver rates</h4><p>The rates you set in Sunaar Pro appear in the app automatically, a few seconds after you change them.</p><p class="sf-why"><b>For you:</b> fewer "aaj ka bhav kya hai?" calls during busy hours.</p></div>
-      <div class="sf reveal"><span class="sf-n">03</span><h4>Your jewellery catalogue</h4><p>Pieces in your stock show with photo, weight and purity. Sold pieces disappear by themselves. You choose whether prices are shown.</p><p class="sf-why"><b>For you:</b> customers choose a design at home and walk in ready to buy.</p></div>
-      <div class="sf reveal"><span class="sf-n">04</span><h4>Offers &amp; saving schemes</h4><p>Post a festive offer or a gold saving scheme from Sunaar Pro. Customers see it in the app and reply to you on WhatsApp with one tap.</p><p class="sf-why"><b>For you:</b> a free channel to announce offers to all your customers.</p></div>
-      <div class="sf reveal"><span class="sf-n">05</span><h4>All their bills, as PDF</h4><p>Every bill from your shop, with items, weights, GST and total. The customer can view and download the same A4 tax invoice and the small receipt you print, with your logo and design.</p><p class="sf-why"><b>For you:</b> no more "please send my old bill again" requests. A professional record that builds trust.</p></div>
-      <div class="sf reveal"><span class="sf-n">06</span><h4>Scheme instalments</h4><p>For each gold saving scheme: instalments paid, amount left and the next due date.</p><p class="sf-why"><b>For you:</b> customers keep track themselves and pay on time.</p></div>
-      <div class="sf reveal"><span class="sf-n">07</span><h4>Orders &amp; repairs</h4><p>The status of their custom orders (advance paid, balance, expected date) and repairs (being repaired, ready to collect).</p><p class="sf-why"><b>For you:</b> fewer "is my order ready?" calls.</p></div>
-      <div class="sf reveal"><span class="sf-n">08</span><h4>Udhar &amp; loyalty points</h4><p>Their udhar (credit) balance with every entry, and the loyalty points they have earned at your shop.</p><p class="sf-why"><b>For you:</b> clear accounts mean fewer disputes, and points bring them back.</p></div>
-      <div class="sf reveal"><span class="sf-n">09</span><h4>Girvi (only if you allow it)</h4><p>Off by default. Switch it on and customers see their girvi loan, interest due and total to pay.</p><p class="sf-why"><b>For you:</b> your choice, shop by shop.</p></div>
-      <div class="sf reveal"><span class="sf-n">10</span><h4>Call, WhatsApp, directions</h4><p>One tap to call your shop, message you on WhatsApp or get directions on Google Maps.</p><p class="sf-why"><b>For you:</b> easy for new customers to find you.</p></div>
+    <div class="sv-rows">
+      <div class="sv-row reveal">
+        <div class="sv-pics"><div class="sp-frame"><img src="assets/sathi-welcome.webp" alt="Sunaar Sathi: customer types the Shop ID" loading="lazy" width="750" height="1554"></div><div class="sp-frame"><img src="assets/sathi-rates.webp" alt="Sunaar Sathi: the jeweller's gold and silver rates" loading="lazy" width="750" height="1554"></div></div>
+        <div class="sv-text"><span class="sv-tag">Your shop on their phone</span><h3>Your name, your logo, your rates</h3>
+          <p>The customer types your Shop ID once. The app opens with your shop's name and logo, and shows today's gold and silver rates, a few seconds after you change them in Sunaar Pro. One tap to call you, WhatsApp you or get directions.</p>
+          <p class="sv-why"><b>For you:</b> fewer "aaj ka bhav kya hai?" calls, and your brand on the customer's phone.</p></div>
+      </div>
+      <div class="sv-row sv-flip reveal">
+        <div class="sv-pics"><div class="sp-frame"><img src="assets/sathi-jewellery.webp" alt="Sunaar Sathi: jewellery catalogue with photos" loading="lazy" width="750" height="1554"></div><div class="sp-frame"><img src="assets/sathi-offers.webp" alt="Sunaar Sathi: offers and saving schemes" loading="lazy" width="750" height="1554"></div></div>
+        <div class="sv-text"><span class="sv-tag">Catalogue &amp; offers</span><h3>Your jewellery and offers, always up to date</h3>
+          <p>Pieces in your stock show with photo, weight and purity. Sold pieces disappear by themselves, and you choose whether prices are shown. Your festive offers and gold saving schemes appear too, and customers reply on WhatsApp with one tap.</p>
+          <p class="sv-why"><b>For you:</b> customers choose a design at home and walk in ready to buy.</p></div>
+      </div>
+      <div class="sv-row reveal">
+        <div class="sv-pics sv-bills"><div class="sp-frame"><img src="assets/sathi-bill.webp" alt="Sunaar Sathi: a bill with View and Download buttons" loading="lazy" width="750" height="1554"></div>
+          <div class="sv-docs"><img class="sv-a4" src="assets/sathi-a4.webp" alt="The A4 tax invoice the customer downloads" loading="lazy" width="910" height="797"><img class="sv-th" src="assets/sathi-th.webp" alt="The small receipt the customer downloads" loading="lazy" width="473" height="978"></div></div>
+        <div class="sv-text"><span class="sv-tag">Bills as PDF</span><h3>Every bill, ready to view and download</h3>
+          <p>All their bills from your shop, with items, weights, GST and total. The customer can view and download <b>the same A4 tax invoice and small receipt you print</b>, with your logo and design.</p>
+          <p class="sv-why"><b>For you:</b> no more "please send my old bill again". A proper record that builds trust.</p></div>
+      </div>
+      <div class="sv-row sv-flip reveal">
+        <div class="sv-pics"><div class="sp-frame"><img src="assets/sathi-account.webp" alt="Sunaar Sathi: the customer's schemes, orders and points" loading="lazy" width="750" height="1554"></div></div>
+        <div class="sv-text"><span class="sv-tag">Their own account</span><h3>Schemes, orders, repairs, udhar and points</h3>
+          <ul class="ticks">
+            <li>Gold saving scheme: instalments paid, amount left, next due date</li>
+            <li>Custom orders: advance, balance and status</li>
+            <li>Repairs: being repaired or ready to collect</li>
+            <li>Udhar balance with every entry, and loyalty points</li>
+            <li>Girvi only if you switch it on</li>
+          </ul>
+          <p class="sv-why"><b>For you:</b> fewer "is my order ready?" calls, and customers pay instalments on time.</p></div>
+      </div>
     </div>
 
     <div class="sathi-two">
@@ -273,37 +394,10 @@
       </div>
     </div>
 
-    <div class="sathi-grid">
-      <div class="sathi-card reveal">
-        <h3>What your customers get</h3>
-        <ul class="ticks">
-          <li>Your shop's own gold and silver rates, every day</li>
-          <li>Your jewellery catalogue with photos and prices</li>
-          <li>Your offers and gold saving schemes, joined on WhatsApp</li>
-          <li>All their bills from your shop, with A4 and receipt PDFs to view and download</li>
-          <li>Scheme instalments paid and next due date</li>
-          <li>Order and repair status, udhar balance, loyalty points</li>
-          <li>Call, WhatsApp and directions to your shop</li>
-          <li>Your shop's logo on their home screen</li>
-        </ul>
-      </div>
-      <div class="sathi-card reveal">
-        <h3>How it works</h3>
-        <ol class="sathi-steps">
-          <li>Publish from Sunaar Pro. Open Customer App and press Publish. Your shop gets its own Shop ID.</li>
-          <li>Customer opens Sunaar Sathi and types your Shop ID. Your shop opens with your name and logo.</li>
-          <li>Their Sathi ID is printed on every bill. With the Sathi ID and their registered mobile number, they see their own bills and schemes. Nobody else can.</li>
-        </ol>
-        <p class="sathi-safe">Safe by design: a customer only sees their own account, and only with both the Sathi ID and the mobile number registered with your shop.</p>
-      </div>
-      <div class="sathi-card sathi-plan reveal">
-        <span class="tag">Included in Premium</span>
-        <h3>Sunaar Sathi comes with the Premium plan</h3>
-        <p class="sp-price">₹799 <small>+ 18% GST / month</small></p>
-        <p class="sp-sub">or ₹7,990 a year · 2 devices included · everything in Business</p>
-        <p>The app is free for your customers. More customers coming back, fewer calls asking "what is today's rate?"</p>
-        <a class="btn btn-gold" href="#pricing">See Premium plan</a>
-      </div>
+    <div class="sv-plan reveal">
+      <div><span class="tag">Included in Premium</span><h3>Sunaar Sathi comes with the Premium plan</h3>
+        <p>₹799 + 18% GST a month, or ₹7,990 a year. 2 devices included, and everything in Business. The app is free for your customers.</p></div>
+      <a class="btn btn-gold" href="#pricing">See plans</a>
     </div>
 
     <div class="sathi-faq">
@@ -321,109 +415,6 @@
   </div>
 </section>
 
-<section id="pricing" style="background:var(--cream-2)">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Simple pricing</span>
-      <h2>A plan for every counter</h2>
-      <p>Start free and upgrade when you're ready. Pay monthly, yearly (2 months free), or for 3 years at once and save about 25% with the price locked.</p>
-    </div>
-    <div class="bill-switch reveal" role="group" aria-label="Billing period">
-      <button type="button" data-period="m" aria-pressed="true">Monthly</button>
-      <button type="button" data-period="y" aria-pressed="false">Yearly <span>2 months free</span></button>
-      <button type="button" data-period="t" aria-pressed="false">3 Years <span>Save 25%</span></button>
-    </div>
-    <div class="dev-pick reveal">
-      <p class="dp-q">How many devices will you use?</p>
-      <div class="dp-row">
-        <button type="button" class="dp-btn" data-step="-1" aria-label="Fewer devices">−</button>
-        <span class="dp-n" id="devCount">1</span>
-        <button type="button" class="dp-btn" data-step="1" aria-label="More devices">+</button>
-      </div>
-      <p class="dp-note">Phones, tablets, Windows PCs or POS machines. Pro, Business and Premium include 2, Basic includes 1; each extra device is ₹29/month (₹290/year).</p>
-    </div>
-    <div class="plans five">
-      <div class="plan reveal">
-        <span class="tag tag-plain">Forever</span>
-        <h3>Free</h3>
-        <p class="for">New or very small shop getting started</p>
-        <div class="price" data-m="0" data-y="0" data-t="0"></div><div class="per" data-m="0" data-y="0" data-t="0"></div>
-        <ul><li>1 device</li><li>Up to 50 bills a month, 50 stock items</li><li>New Sale, Quick Gold/Silver bills, Tax Invoice</li><li>Unlimited estimates, GST invoices with HUID</li><li>Customers, gold rates, daily report</li><li>Thermal &amp; A4 printing, barcode scanner</li><li>Data saved on your device</li></ul>
-        <a class="btn btn-maroon" href="#contact">Start free</a>
-      </div>
-      <div class="plan reveal">
-        <h3>Basic</h3>
-        <p class="for">Small shop with one billing counter</p>
-        <div class="price" data-m="249" data-y="2490" data-t="6690"></div><div class="per" data-m="249" data-y="2490" data-t="6690"></div>
-        <ul><li>1 device included — add more for ₹29/month each</li><li>Unlimited bills &amp; stock</li><li>Everything in the Free plan, with no limits</li><li>Udhar khata, cash book, quotations</li><li>GST return (GSTR-1 / 3B), BIS register</li><li>Old Gold / Silver Bill, URD exchange</li><li>Monthly, yearly &amp; custom reports</li></ul>
-        <a class="btn btn-maroon" href="#contact">Get started</a>
-      </div>
-      <div class="plan best reveal">
-        <span class="tag">Most shops</span>
-        <h3>Pro</h3>
-        <p class="for">Busy shop with more counters</p>
-        <div class="price" data-inc="2" data-m="399" data-y="3990" data-t="10790"></div><div class="per" data-inc="2" data-m="399" data-y="3990" data-t="10790"></div>
-        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Basic</li><li>Girvi Khata</li><li>Sale Returns, exchange &amp; credit notes</li><li>Cloud sync &amp; backup</li><li>Bills &amp; reports on WhatsApp</li><li>Barcode labels, data import</li><li>Advance booking, job work, schemes, karigar</li></ul>
-        <a class="btn btn-gold" href="#contact">Get started</a>
-      </div>
-      <div class="plan reveal">
-        <h3>Business</h3>
-        <p class="for">Bigger shop, staff, or more than one outlet</p>
-        <div class="price" data-inc="2" data-m="599" data-y="5990" data-t="16190"></div><div class="per" data-inc="2" data-m="599" data-y="5990" data-t="16190"></div>
-        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Pro</li><li>Wholesale metal account: tunch, metal payments, bhav cut</li><li>Several shops in one account</li><li>Staff &amp; payroll</li><li>P&amp;L, balance sheet, ledger, vouchers, Tally export</li><li>Priority support &amp; setup help</li><li class="soon">Coming soon: staff logins, auto WhatsApp reminders, RFID</li></ul>
-        <a class="btn btn-maroon" href="#contact">Get started</a>
-      </div>
-      <div class="plan reveal">
-        <span class="tag tag-plain">With Sunaar Sathi</span>
-        <h3>Premium</h3>
-        <p class="for">Shops that want their customers on an app</p>
-        <div class="price" data-inc="2" data-m="799" data-y="7990" data-t="21590"></div><div class="per" data-inc="2" data-m="799" data-y="7990" data-t="21590"></div>
-        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Business</li><li><b>Sunaar Sathi customer app</b> — your rates, jewellery, offers, and each customer's bills &amp; schemes on their phone</li></ul>
-        <a class="btn btn-maroon" href="#sathi">See Sunaar Sathi</a>
-      </div>
-    </div>
-    <div class="plan-dots" aria-hidden="true"></div>
-    <p class="swipe-hint">Swipe to see all 5 plans →</p>
-
-    <div class="girvi-plan reveal">
-      <div class="gp-left">
-        <span class="gp-eyebrow">Only do girvi?</span>
-        <h3>Girvi plan</h3>
-        <p class="gp-for">For money-lending shops that only do girvi. 1 device included.</p>
-        <div class="price" data-m="299" data-y="2990" data-t="8090"></div><div class="per" data-m="299" data-y="2990" data-t="8090"></div>
-        <a class="btn btn-gold" href="#contact">Choose Girvi plan</a>
-      </div>
-      <ul class="gp-list">
-        <li>Complete Girvi Khata — unlimited girvi</li>
-        <li>KYC: customer photo &amp; signature, 3 photos per item</li>
-        <li>Simple or compound interest, grace days, minimum months</li>
-        <li>Payments, top-up, renew, part release, release, forfeit</li>
-        <li>Receipts with signature, packet labels, receipts on WhatsApp</li>
-        <li>Overdue, At-risk and Due-soon lists</li>
-        <li>Loans &amp; payments by cash, UPI or bank (NEFT / RTGS)</li>
-        <li>Customers, Cash Book, interest calculator, cloud backup</li>
-        <li class="gp-more"><button type="button">See everything included ▾</button></li>
-        <li class="gp-note">No billing, stock or GST invoices — Pro includes Girvi Khata plus everything else.</li>
-      </ul>
-    </div>
-
-    <details class="compare reveal">
-      <summary>Compare every feature</summary>
-      <div class="compare-box">
-        <table>
-          <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Basic</th><th scope="col" class="pick">Pro</th><th scope="col">Business</th><th scope="col">Premium</th></tr></thead>
-          <tbody id="compareRows"></tbody>
-        </table>
-      </div>
-    </details>
-
-    <div class="plan-notes reveal">
-      <div><b>Missed a renewal?</b> 7 days of grace, then your shop moves to the Free plan. Your data is never deleted.</div>
-      <div><b>Every plan:</b> free setup, free updates, help guides on every screen.</div>
-    </div>
-    <p class="note">Prices in Indian rupees, per shop, excluding 18% GST. 3-year plans are paid upfront with the price locked. "Coming soon" features are added to the listed plans at no extra cost.</p>
-  </div>
-</section>
 
 <!-- FAQ -->
 <section id="faq">
