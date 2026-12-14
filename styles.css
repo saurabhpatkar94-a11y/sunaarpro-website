@@ -734,3 +734,13 @@ footer{background:#3A010A;border-top:0}
 .wb-form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
 .wb-form input{flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:9px 13px;font:400 16px 'Poppins',system-ui,sans-serif}
 .wb-form button{border:0;border-radius:999px;background:#128C4B;color:#fff;padding:9px 14px;font:600 .82rem 'Poppins',system-ui,sans-serif;cursor:pointer}
+
+/* Device picker (pricing) */
+.dev-pick{max-width:520px;margin:-14px auto 30px;padding:14px 18px;border-radius:18px;background:var(--glass-2,rgba(255,255,255,.06));border:1px solid var(--line);text-align:center}
+.dev-pick .dp-q{font:700 .98rem 'Poppins',system-ui,sans-serif;color:var(--ink);margin:0 0 8px}
+.dev-pick .dp-row{display:flex;align-items:center;justify-content:center;gap:16px}
+.dev-pick .dp-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font:700 1.3rem 'Poppins',system-ui,sans-serif;cursor:pointer;line-height:1}
+.dev-pick .dp-btn:disabled{opacity:.3;cursor:default}
+.dev-pick .dp-n{font:800 1.7rem 'Poppins',system-ui,sans-serif;color:var(--gold-2);min-width:36px}
+.dev-pick .dp-note{font-size:.78rem;color:var(--muted,#9aa);margin:8px 0 0}
+.price .dp-break{display:block;font-size:.72rem;font-weight:600;color:var(--gold-2);margin-top:2px}
