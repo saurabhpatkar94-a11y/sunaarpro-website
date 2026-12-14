@@ -769,3 +769,21 @@ footer{background:#3A010A;border-top:0}
 .sathi-plan p{color:rgba(255,255,255,.85);font-size:.9rem}
 .sathi-plan .btn{margin-top:8px}
 @media (max-width:900px){.sathi-grid{grid-template-columns:1fr}.sathi-phones{justify-content:flex-start}.sathi-phones figure{flex-basis:180px}}
+
+/* Sunaar Sathi: every feature explained */
+.sathi-feat-head{text-align:center;margin:64px auto 26px;max-width:720px}
+.sathi-feat-head h3{font-size:clamp(1.5rem,2.8vw,2rem);color:var(--maroon)}
+.sathi-feat-head p{color:var(--muted)}
+.sathi-feats{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+@media (max-width:1100px){.sathi-feats{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.sathi-feats{grid-template-columns:1fr}}
+.sf{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 22px 18px;position:relative}
+.sf-n{font:700 .78rem 'Poppins',sans-serif;letter-spacing:.1em;color:var(--gold-3)}
+.sf h4{font-size:1.08rem;color:var(--maroon);margin:6px 0 8px}
+.sf p{font-size:.92rem;color:var(--ink)}
+.sf .sf-why{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted);font-size:.88rem}
+.sf .sf-why b{color:var(--maroon)}
+.sathi-two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0 18px}
+.sathi-faq{margin-top:56px}
+.sathi-faq h3{text-align:center;font-size:clamp(1.4rem,2.6vw,1.8rem);color:var(--maroon);margin-bottom:18px}
+@media (max-width:760px){.sathi-two{grid-template-columns:1fr}.sathi-feat-head{margin-top:44px}}
