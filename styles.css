@@ -831,3 +831,13 @@ footer{background:#3A010A;border-top:0}
 .sv-shot.sv-phone .sp-frame{width:auto;height:206px}
 .sv-shot.sv-phone .sp-frame img{height:100%;width:auto;max-height:none}
 .sv-plan .btn{white-space:nowrap;flex:0 0 auto}
+/* Device picker: readable numbers */
+.dev-pick{background:#fff;border:2px solid var(--gold);box-shadow:0 10px 30px -18px rgba(107,1,21,.45)}
+.dev-pick .dp-q{color:var(--maroon);font-size:1.05rem}
+.dev-pick .dp-n{color:var(--maroon);font-size:2rem;min-width:44px}
+.dev-pick .dp-btn{background:var(--maroon);color:#fff;border:0}
+.dev-pick .dp-btn:disabled{background:#d9cfc2;color:#fff;opacity:1}
+.dev-pick .dp-note{color:var(--muted);font-size:.82rem}
+.price .dp-break{font:600 .8rem 'Poppins',system-ui,sans-serif;text-transform:none;letter-spacing:0;color:var(--maroon)}
+.plan.best .price .dp-break{color:var(--gold-2)}
+.dev-pick{margin:18px auto 30px}
