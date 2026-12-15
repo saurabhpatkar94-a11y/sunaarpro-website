@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
 
@@ -109,15 +109,6 @@
       <button type="button" data-period="y" aria-pressed="false">Yearly <span>2 months free</span></button>
       <button type="button" data-period="t" aria-pressed="false">3 Years <span>Save 25%</span></button>
     </div>
-    <div class="dev-pick reveal">
-      <p class="dp-q">How many devices will you use?</p>
-      <div class="dp-row">
-        <button type="button" class="dp-btn" data-step="-1" aria-label="Fewer devices">−</button>
-        <span class="dp-n" id="devCount">1</span>
-        <button type="button" class="dp-btn" data-step="1" aria-label="More devices">+</button>
-      </div>
-      <p class="dp-note">Phones, tablets, Windows PCs or POS machines. Pro, Business and Premium include 2, Basic includes 1; each extra device is ₹29/month (₹290/year).</p>
-    </div>
     <div class="plans five">
       <div class="plan reveal">
         <span class="tag tag-plain">Forever</span>
@@ -131,6 +122,7 @@
         <h3>Basic</h3>
         <p class="for">Small shop with one billing counter</p>
         <div class="price" data-m="249" data-y="2490" data-t="6690"></div><div class="per" data-m="249" data-y="2490" data-t="6690"></div>
+        <div class="picks"><div class="out-pick" data-kind="dev"><span>Devices</span><button type="button" class="op-btn" data-ostep="-1" aria-label="Fewer devices">−</button><b class="out-n">1</b><button type="button" class="op-btn" data-ostep="1" aria-label="More devices">+</button></div></div>
         <ul><li>1 device included — add more for ₹29/month each</li><li>Unlimited bills &amp; stock</li><li>Everything in the Free plan, with no limits</li><li>Udhar khata, cash book, quotations</li><li>GST return (GSTR-1 / 3B), BIS register</li><li>Old Gold / Silver Bill, URD exchange</li><li>Monthly, yearly &amp; custom reports</li></ul>
         <a class="btn btn-maroon" href="#contact">Get started</a>
       </div>
@@ -139,22 +131,25 @@
         <h3>Pro</h3>
         <p class="for">Busy shop with more counters</p>
         <div class="price" data-inc="2" data-m="399" data-y="3990" data-t="10790"></div><div class="per" data-inc="2" data-m="399" data-y="3990" data-t="10790"></div>
+        <div class="picks"><div class="out-pick" data-kind="dev"><span>Devices</span><button type="button" class="op-btn" data-ostep="-1" aria-label="Fewer devices">−</button><b class="out-n">2</b><button type="button" class="op-btn" data-ostep="1" aria-label="More devices">+</button></div></div>
         <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Basic</li><li>Girvi Khata</li><li>Sale Returns, exchange &amp; credit notes</li><li>Cloud sync &amp; backup</li><li>Bills &amp; reports on WhatsApp</li><li>Barcode labels, data import</li><li>Advance booking, job work, schemes, karigar</li></ul>
         <a class="btn btn-gold" href="#contact">Get started</a>
       </div>
       <div class="plan reveal">
         <h3>Business</h3>
         <p class="for">Bigger shop, staff, or more than one outlet</p>
-        <div class="price" data-inc="2" data-m="599" data-y="5990" data-t="16190"></div><div class="per" data-inc="2" data-m="599" data-y="5990" data-t="16190"></div>
-        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Pro</li><li>Wholesale metal account: tunch, metal payments, bhav cut</li><li>Several shops in one account</li><li>Staff &amp; payroll</li><li>P&amp;L, balance sheet, ledger, vouchers, Tally export</li><li>Priority support &amp; setup help</li><li class="soon">Coming soon: staff logins, auto WhatsApp reminders, RFID</li></ul>
+        <div class="price" data-inc="2" data-out="1" data-m="599" data-y="5990" data-t="16190"></div><div class="per" data-inc="2" data-out="1" data-m="599" data-y="5990" data-t="16190"></div>
+        <div class="picks"><div class="out-pick" data-kind="dev"><span>Devices</span><button type="button" class="op-btn" data-ostep="-1" aria-label="Fewer devices">−</button><b class="out-n">2</b><button type="button" class="op-btn" data-ostep="1" aria-label="More devices">+</button></div><div class="out-pick" data-kind="out"><span>Outlets (shops)</span><button type="button" class="op-btn" data-ostep="-1" aria-label="Fewer outlets (shops)">−</button><b class="out-n">2</b><button type="button" class="op-btn" data-ostep="1" aria-label="More outlets (shops)">+</button></div></div>
+        <ul><li>2 devices included — add more for ₹29/month each</li><li>2 outlets included — more shops? Add each for ₹499/month</li><li>Everything in Pro</li><li>Wholesale metal account: tunch, metal payments, bhav cut</li><li>Staff &amp; payroll</li><li>P&amp;L, balance sheet, ledger, vouchers, Tally export</li><li>Priority support &amp; setup help</li><li class="soon">Coming soon: staff logins, auto WhatsApp reminders, RFID</li></ul>
         <a class="btn btn-maroon" href="#contact">Get started</a>
       </div>
       <div class="plan reveal">
         <span class="tag tag-plain">With Sunaar Sathi</span>
         <h3>Premium</h3>
         <p class="for">Shops that want their customers on an app</p>
-        <div class="price" data-inc="2" data-m="799" data-y="7990" data-t="21590"></div><div class="per" data-inc="2" data-m="799" data-y="7990" data-t="21590"></div>
-        <ul><li>2 devices included — add more for ₹29/month each</li><li>Everything in Business</li><li><b>Sunaar Sathi customer app</b> — your rates, jewellery, offers, and each customer's bills &amp; schemes on their phone</li></ul>
+        <div class="price" data-inc="2" data-out="1" data-m="799" data-y="7990" data-t="21590"></div><div class="per" data-inc="2" data-out="1" data-m="799" data-y="7990" data-t="21590"></div>
+        <div class="picks"><div class="out-pick" data-kind="dev"><span>Devices</span><button type="button" class="op-btn" data-ostep="-1" aria-label="Fewer devices">−</button><b class="out-n">2</b><button type="button" class="op-btn" data-ostep="1" aria-label="More devices">+</button></div><div class="out-pick" data-kind="out"><span>Outlets (shops)</span><button type="button" class="op-btn" data-ostep="-1" aria-label="Fewer outlets (shops)">−</button><b class="out-n">2</b><button type="button" class="op-btn" data-ostep="1" aria-label="More outlets (shops)">+</button></div></div>
+        <ul><li>2 devices included — add more for ₹29/month each</li><li>2 outlets included — more shops? Add each for ₹499/month</li><li>Everything in Business</li><li><b>Sunaar Sathi customer app</b> — your rates, jewellery, offers, and each customer's bills &amp; schemes on their phone</li></ul>
         <a class="btn btn-maroon" href="#sathi">See Sunaar Sathi</a>
       </div>
     </div>
@@ -167,6 +162,7 @@
         <h3>Girvi plan</h3>
         <p class="gp-for">For money-lending shops that only do girvi. 1 device included.</p>
         <div class="price" data-m="299" data-y="2990" data-t="8090"></div><div class="per" data-m="299" data-y="2990" data-t="8090"></div>
+        <div class="picks"><div class="out-pick" data-kind="dev"><span>Devices</span><button type="button" class="op-btn" data-ostep="-1" aria-label="Fewer devices">−</button><b class="out-n">1</b><button type="button" class="op-btn" data-ostep="1" aria-label="More devices">+</button></div></div>
         <a class="btn btn-gold" href="#contact">Choose Girvi plan</a>
       </div>
       <ul class="gp-list">
@@ -647,6 +643,8 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
     ['Limits', null],
     ['Number of devices', ['1','1 + extra','2 + extra','2 + extra','2 + extra']],
     ['Extra device', ['—','₹29/month','₹29/month','₹29/month','₹29/month']],
+    ['Outlets (shops) in one account', ['1','1','1','2 + extra','2 + extra']],
+    ['Extra outlet', ['—','—','—','₹499/month','₹499/month']],
     ['Bills per month', ['50','Unlimited','Unlimited','Unlimited','Unlimited']],
     ['Stock items', ['50','Unlimited','Unlimited','Unlimited','Unlimited']],
     ['Billing', null],
@@ -692,7 +690,6 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
     ['Send bills & reports on WhatsApp', 'nnyyy'],
     ['Automatic WhatsApp reminders (girvi, schemes, birthdays)', 'nnnss'],
     ['Import data from old software', 'nnyyy'],
-    ['Several shops in one account', 'nnnyy'],
     ['RFID stock scanning', 'nnnss'],
     ['Customers & growth', null],
     ['Loyalty points', 'nnnyy'],
@@ -717,29 +714,38 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
   var inr2 = function(n){ return '₹' + n.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
   var UNIT = { m: 'month', y: 'year', t: '3 years' };
   // Extra devices: every paid plan includes 1; each extra is added on
-  var EXTRA = { m: 29, y: 290, t: 790 }, devs = 1, cur = 'm';
+  var EXTRA = { m: 29, y: 290, t: 790 }, cur = 'm';
+  // Business and Premium include 2 outlets; each extra outlet is added on
+  var OUT = { m: 499, y: 4990, t: 13490 };
+  function card(el){ return el.closest('.plan, .girvi-plan'); }
+  function incOf(el){ return +(card(el).querySelector('.price').dataset.inc || 1); }
+  function cnt(el, kind){ return +(card(el).dataset[kind] || (kind === 'dev' ? incOf(el) : 2)); }
+  function outsOf(el){ return cnt(el, 'out'); }
+  function addOn(el, p){ var x = Math.max(0, cnt(el, 'dev') - (+el.dataset.inc || 1)), o = el.dataset.out ? Math.max(0, outsOf(el) - 2) : 0; return { x: x, o: o, amt: function(q){ return x * EXTRA[q] + o * OUT[q]; } }; }
   function render(p){
     cur = p;
-    document.getElementById('devCount').textContent = devs;
-    document.querySelectorAll('.dp-btn').forEach(function(b){ b.disabled = (+b.dataset.step < 0 && devs <= 1) || (+b.dataset.step > 0 && devs >= 10); });
     document.querySelectorAll('.bill-switch button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.period === p); });
     document.querySelectorAll('#pricing .price[data-m]').forEach(function(el){
-      var v = +el.dataset[p], x = Math.max(0, devs - (+el.dataset.inc || 1));
-      el.innerHTML = v === 0 ? '₹0 <small>forever</small>' : inr(v + x * EXTRA[p]) + ' <small>+ 18% GST / ' + UNIT[p] + '</small>'
-        + (x > 0 ? '<span class="dp-break">' + inr(v) + ' plan + ' + x + ' extra device' + (x > 1 ? 's' : '') + ' × ' + inr(EXTRA[p]) + '</span>' : '');
+      var v = +el.dataset[p], a = addOn(el, p), parts = [];
+      if (a.x) parts.push(a.x + ' extra device' + (a.x > 1 ? 's' : '') + ' × ' + inr(EXTRA[p]));
+      if (a.o) parts.push(a.o + ' extra outlet' + (a.o > 1 ? 's' : '') + ' × ' + inr(OUT[p]));
+      el.innerHTML = v === 0 ? '₹0 <small>forever</small>' : inr(v + a.amt(p)) + ' <small>+ 18% GST / ' + UNIT[p] + '</small>'
+        + (parts.length ? '<span class="dp-break">' + inr(v) + ' plan + ' + parts.join(' + ') + '</span>' : '');
     });
     document.querySelectorAll('#pricing .per[data-m]').forEach(function(el){
-      var m = +el.dataset.m, y = +el.dataset.y, t = +el.dataset.t, x = Math.max(0, devs - (+el.dataset.inc || 1));
-      if (m === 0) { el.textContent = devs > 1 ? 'Free plan is for 1 device only.' : 'No payment, no card. Upgrade any time.'; return; }
-      m += x * EXTRA.m; y += x * EXTRA.y; t += x * EXTRA.t;
+      var m = +el.dataset.m, y = +el.dataset.y, t = +el.dataset.t, a = addOn(el);
+      if (m === 0) { el.textContent = 'No payment, no card. Upgrade any time.'; return; }
+      m += a.amt('m'); y += a.amt('y'); t += a.amt('t');
       el.textContent = p === 'm' ? inr2(m * 1.18) + ' a month with GST'
         : p === 'y' ? inr2(y * 1.18) + ' with GST · about ' + inr(y / 12) + '/month before GST · saves ' + inr(m * 12 - y)
         : inr2(t * 1.18) + ' with GST · about ' + inr(t / 36) + '/month before GST · saves ' + inr(m * 36 - t) + ' · price locked';
     });
+    document.querySelectorAll('.out-pick').forEach(function(pk){ var k = pk.dataset.kind, n = cnt(pk, k), lo = k === 'dev' ? incOf(pk) : 2; pk.querySelector('.out-n').textContent = n;
+      pk.querySelectorAll('.op-btn').forEach(function(b){ b.disabled = (+b.dataset.ostep < 0 && n <= lo) || (+b.dataset.ostep > 0 && n >= 10); }); });
     document.querySelectorAll('.girvi-price').forEach(function(el){ el.textContent = inr(+el.dataset[p]) + ' / ' + UNIT[p]; });
   }
   document.querySelectorAll('.bill-switch button').forEach(function(b){ b.addEventListener('click', function(){ render(b.dataset.period); }); });
-  document.querySelectorAll('.dp-btn').forEach(function(b){ b.addEventListener('click', function(){ devs = Math.max(1, Math.min(10, devs + +b.dataset.step)); render(cur); }); });
+  document.querySelectorAll('.op-btn').forEach(function(b){ b.addEventListener('click', function(){ var k = b.closest('.out-pick').dataset.kind, lo = k === 'dev' ? incOf(b) : 2; card(b).dataset[k] = Math.max(lo, Math.min(10, cnt(b, k) + +b.dataset.ostep)); render(cur); }); });
   render('m');
 })();
 </script>

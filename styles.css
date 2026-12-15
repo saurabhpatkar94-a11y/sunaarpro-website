@@ -841,3 +841,12 @@ footer{background:#3A010A;border-top:0}
 .price .dp-break{font:600 .8rem 'Poppins',system-ui,sans-serif;text-transform:none;letter-spacing:0;color:var(--maroon)}
 .plan.best .price .dp-break{color:var(--gold-2)}
 .dev-pick{margin:18px auto 30px}
+/* Premium: choose number of outlets */
+.out-pick{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px 0 12px;padding:8px 10px;border:2px solid var(--gold);border-radius:14px;background:#fff}
+.out-pick span{font:700 .85rem 'Poppins',system-ui,sans-serif;color:var(--maroon);margin-right:auto}
+.out-pick b{font:800 1.35rem 'Poppins',system-ui,sans-serif;color:var(--maroon);min-width:26px;text-align:center}
+.out-pick .op-btn{width:34px;height:34px;border-radius:50%;border:0;background:var(--maroon);color:#fff;font:700 1.15rem 'Poppins',system-ui,sans-serif;cursor:pointer;line-height:1}
+.out-pick .op-btn:disabled{background:#d9cfc2;cursor:default}
+.picks{display:flex;flex-direction:column;gap:6px;margin:6px 0 12px}
+.picks .out-pick{margin:0;padding:6px 10px}
+.girvi-plan .picks{max-width:260px}
