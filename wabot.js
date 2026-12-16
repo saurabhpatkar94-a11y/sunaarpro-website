@@ -15,7 +15,7 @@
     ['Is there a free plan?', 'Yes. The Free plan is ₹0 forever: 1 device, up to 50 bills a month and 50 stock items.'],
     ['Which devices does it work on?', 'Android phones and tablets, the PosiFlow PSF11 billing machine and Windows PCs. iPhone and iPad are coming soon.'],
     ['Do you have Girvi Khata?', 'Yes. Girvi Khata has customer photo and signature, item photos, interest, part release and receipts. It is in Pro and above, or in the separate Girvi plan.'],
-    ['Do you sell billing machines and printers?', 'Yes. We sell billing machines (Android and Windows), bill printers, the CD 410 barcode label printer, portable printers and barcode scanners, set up with Sunaar Pro. See prices in the Hardware section of this page, or ask us on WhatsApp.'],
+    ['Do you sell billing machines and printers?', 'Yes. We sell billing machines (Android and Windows), bill printers, the CD 410 barcode label printer, portable printers and barcode scanners, set up with Sunaar Pro. See them in the Hardware section of this page, and ask us on WhatsApp for prices.'],
     ['Can I print labels and bills?', 'Yes. Bills print on A4 or 80mm thermal printers on every plan. Barcode label printing is in Pro and above.'],
     ['Can you move my old data?', 'Yes, on Pro and above. Export your stock, customers, girvi and old bills to Excel, and Sunaar Pro imports them.'],
     ['When can I get the app?', 'Sunaar Pro is getting ready to launch. Message us on WhatsApp to book a free demo.']
