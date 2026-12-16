@@ -1009,3 +1009,12 @@ footer h4{color:#fff}
 .sathi-word{font-weight:800;font-size:clamp(3rem,9vw,6.5rem);line-height:1;letter-spacing:-.03em;background:linear-gradient(110deg,#F7E09A 0%,#E9C766 35%,#FFF6D2 50%,#D4AF37 70%,#F2D27A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
 #sathi .sec-head h2{font-size:clamp(1.5rem,3vw,2.2rem)}
 @media (max-width:600px){.sathi-brand{flex-direction:column;gap:10px}.sathi-word{font-size:clamp(2.6rem,13vw,3.4rem);white-space:nowrap}}
+/* Cloud & security strip */
+#security{background:#fff}
+.sec-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.sec-tile{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:20px 18px;display:flex;flex-direction:column;gap:6px}
+.sec-tile .ico{margin-bottom:8px;background:rgba(22,163,74,.1);color:#15803D}
+.sec-tile b{font-size:.98rem}
+.sec-tile span{color:var(--muted);font-size:.86rem;line-height:1.45}
+@media (max-width:1100px){.sec-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.sec-grid{grid-template-columns:1fr 1fr;gap:10px}.sec-tile{padding:14px}.sec-tile:last-child{grid-column:1/-1}}

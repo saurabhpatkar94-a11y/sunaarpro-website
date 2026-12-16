@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=22">
+<link rel="stylesheet" href="styles.css?v=23">
 </head>
 <body>
 
@@ -57,6 +57,7 @@
         <li>Free plan to start</li>
         <li>GST invoices</li>
         <li>Android and Windows</li>
+        <li>Cloud sync, encrypted</li>
       </ul>
     </div>
     <div class="hs-visual" aria-hidden="true">
@@ -212,6 +213,23 @@
   </div>
 </section>
 
+<section class="secure" id="security">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Cloud and security</span>
+      <h2>Your shop in the cloud, encrypted and private</h2>
+      <p>On Pro and above, your bills, stock, customers and girvi sync to the cloud as you work. Log in on any phone, tablet or PC and your shop is there.</p>
+    </div>
+    <div class="sec-grid">
+      <div class="sec-tile reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12a3.5 3.5 0 0 0 .5 7z"/></svg></div><b>Cloud access anywhere</b><span>Same bills and stock on every device. Lose a phone? Log in on a new one and get your data back.</span></div>
+      <div class="sec-tile reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><b>Encrypted on the way</b><span>Every sync travels over an encrypted HTTPS (TLS) connection.</span></div>
+      <div class="sec-tile reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><b>Encrypted in storage</b><span>Kept on secure cloud servers with AES-256 disk encryption.</span></div>
+      <div class="sec-tile reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 11 2 2 4-4"/></svg></div><b>Private to your shop</b><span>Your data is locked to your shop's login. No other shop can see it, and Sunaar Sathi customers see only their own bills.</span></div>
+      <div class="sec-tile reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg></div><b>Encrypted backup file</b><span>The backup file saved on your device is locked with AES-256 and your password.</span></div>
+    </div>
+  </div>
+</section>
+
 <section class="sathi" id="sathi">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -297,7 +315,7 @@
       <details><summary>Can I print bills?</summary><p>Yes. Print an A4 tax invoice, or an 80mm thermal receipt on a Bluetooth printer or the PSF11's built-in printer. On Pro and above you can also share the invoice PDF on WhatsApp.</p></details>
       <details><summary>Can I use it on more than one device?</summary><p>Yes, on any paid plan. Pro, Business and Premium include 2 devices, Basic includes 1, and you can add more — phones, tablets, Windows PCs or POS machines — for ₹29 a month each. Your shop data syncs between your devices, so the counter tablet and the owner's phone show the same stock and bills. Need more later? Add devices any time from My Plan in the app.</p></details>
       <details><summary>What if my phone or machine is lost or broken?</summary><p>On Pro and above, your data is backed up to the cloud as you work: bills, stock, customers, girvi and settings. On Free and Basic, data stays on the device, so save backup files and keep a copy elsewhere. Log in on a new phone, tablet or PSF11 while online to get it back. Work saved while offline is backed up once the device is online again. Every plan can also save a backup file on the device.</p></details>
-      <details><summary>Is my data safe?</summary><p>Yes. Data you sync is stored in the cloud, kept separate from every other shop, and only your shop's login can see it. It travels over a secure (HTTPS) connection. Read our <a href="privacy.html">privacy policy</a> for details.</p></details>
+      <details><summary>Is my data safe?</summary><p>Yes. Data you sync is stored in the cloud, kept separate from every other shop, and only your shop's login can see it. It is encrypted on the way (HTTPS/TLS) and encrypted in storage (AES-256) on secure cloud servers. The backup file on your device is also encrypted with AES-256 and your password. Read our <a href="privacy.html">privacy policy</a> for details.</p></details>
       <details><summary>Does it work on the PosiFlow PSF11?</summary><p>Yes. Sunaar Pro runs on the PSF11 all-in-one billing machine and prints receipts on its built-in 80mm thermal printer. Choose "Built-in" in the app&#39;s printer settings.</p></details>
       <details><summary>Does it track HUID and hallmarking?</summary><p>Yes. You can save the HUID with each piece and it appears on your stock list and invoices.</p></details>
       <details><summary>Is there a free plan?</summary><p>Yes. The Free plan costs nothing, forever: 1 device, up to 50 bills a month and 50 stock items, with billing, estimates, GST invoices and printing. Upgrade any time and all your bills and stock come with you.</p></details>
@@ -652,7 +670,7 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
   });
 })();
 </script>
-<script src="wabot.js?v=4" defer></script>
+<script src="wabot.js?v=5" defer></script>
 
 <script>
 // Hardware shop. Order = WhatsApp.
