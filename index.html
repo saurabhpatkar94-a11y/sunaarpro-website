@@ -285,8 +285,8 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">Hardware</span>
-      <h2>Machines, printers and scanners for your counter</h2>
-      <p>Buy your billing machine, bill printer, barcode label printer and scanner from us, set up with Sunaar Pro.</p>
+      <h2>Billing machines and label printer for your counter</h2>
+      <p>Buy your billing machine and barcode label printer from us, set up with Sunaar Pro.</p>
     </div>
     <div class="hw-tabs" role="tablist" id="hwTabs"></div>
     <div class="hw-grid" id="hwGrid"></div>
@@ -808,13 +808,13 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
   });
 })();
 </script>
-<script src="wabot.js?v=3" defer></script>
+<script src="wabot.js?v=4" defer></script>
 
 <script>
 // Hardware shop. Order = WhatsApp.
 (function(){
   var NUM='917774051372';
-  var CATS=[['all','All'],['pos','Billing machines'],['bill','Bill printers'],['label','Label printers'],['mobile','Portable printers'],['scan','Barcode scanners']];
+  var CATS=[['all','All'],['pos','Billing machines'],['label','Label printer']];
   // [id, name, category, tag, specs]
   var P=[
     ['psf11','PSF-11','pos','Tested with Sunaar Pro',['11" HD touch screen, Android 13','8-core, 4 GB RAM + 64 GB','Built-in 80mm printer, NFC','2.4" customer screen, 6400 mAh battery, dual SIM']],
@@ -827,23 +827,7 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
     ['z91','Z91','pos','Handheld',['5.6" display, Android 12','2 GB RAM + 16 GB, SIM slot','Built-in 2" printer','2800 mAh battery']],
     ['windows-pos','Windows POS','pos','Windows',['15" touch display, Windows 10 Pro','Intel i5 (3rd gen), 8 GB RAM, 128 GB SSD','Customer display available']],
     ['d1-windows','D1 Windows','pos','Windows',['11.6" HD touch screen, Windows 10','J1800 processor, 4 GB RAM + 64 GB','Built-in 58mm printer']],
-    ['srs710','SRS 710 UEWB','bill','Auto cut',['80mm receipts, 80mm/s','Auto paper cutter','USB, LAN, WiFi and Bluetooth']],
-    ['kp307','KP307 UEWB','bill','Auto cut',['80mm receipts, 80mm/s','Auto paper cutter','USB, LAN, WiFi and Bluetooth']],
-    ['58301','58301 3 inch','bill','Auto cut',['80mm receipts, 90mm/s','Auto paper cutter','USB and Bluetooth']],
-    ['kp306','KP306','bill','',['80mm receipts, 80mm/s','Manual tear-off','USB and Bluetooth']],
-    ['58201','58201 2 inch','bill','Auto cut',['58mm receipts, 90mm/s','Auto paper cutter','USB and Bluetooth']],
-    ['kp206','KP206','bill','',['58mm receipts, 80mm/s','Manual tear-off','USB and Bluetooth']],
-    ['a4-portable','A4 Portable Printer','bill','A4',['Prints full A4 pages, no ink','670 g, 2200 mAh battery','1000+ sheets per charge','Bluetooth and USB']],
     ['cd410','CD 410','label','Barcode labels',['Jewellery tags and labels up to 100mm wide','80mm/s, USB and Bluetooth','One-tap setup in Sunaar Pro (Barcode Labels → Printer)']],
-    ['80b','80B','mobile','Battery',['Portable 3" printer with battery','Receipts up to 78mm, 80mm/s','USB and Bluetooth']],
-    ['588','588','mobile','Battery',['Portable 2" printer with battery','Receipts up to 58mm, 80mm/s','USB and Bluetooth']],
-    ['ring-scanner','Ring Scanner','scan','Bluetooth',['Worn on the finger, hands free','For tablets and phones','Bluetooth, wireless']],
-    ['desktop-scanner','Desktop Scanner','scan','Hands free',['Sits on the counter, scans by itself','For laptops and PCs','USB cable']],
-    ['2d-wireless-bt','2D Wireless with Bluetooth','scan','Barcode + QR',['Reads barcodes and QR codes','Battery powered','Wireless dongle + Bluetooth (phones too)']],
-    ['2d-wireless','2D Wireless','scan','Barcode + QR',['Reads barcodes and QR codes','Battery powered','USB + wireless dongle']],
-    ['1d-wireless','1D Wireless','scan','',['Reads barcodes','Battery powered','USB + wireless dongle']],
-    ['2d-wired','2D Wired','scan','Barcode + QR',['Reads barcodes and QR codes','For laptops and PCs','USB cable']],
-    ['1d-wired','1D Wired','scan','',['Reads barcodes','For laptops, PCs and phones','USB cable']]
   ];
   var tabs=document.getElementById('hwTabs'), grid=document.getElementById('hwGrid');
   if(!tabs||!grid) return;
