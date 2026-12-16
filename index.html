@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -29,6 +29,7 @@
       <a href="#app">See the app</a>
       <a href="#tour">Feature tour</a>
       <a href="#psf11">PSF11</a>
+      <a href="#hardware">Hardware</a>
       <a href="#features">Features</a>
       <a href="#sathi">Customer app</a>
       <a href="#pricing">Pricing</a>
@@ -276,6 +277,20 @@
     <div class="chips">
       <span>PosiFlow PSF11</span><span>Android phones and tablets</span><span>Windows PCs</span><span>iPhone and iPad</span><span>Bluetooth thermal printers</span><span>A4 printers</span>
     </div>
+  </div>
+</section>
+
+<!-- HARDWARE SHOP -->
+<section class="hw" id="hardware">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Hardware</span>
+      <h2>Machines, printers and scanners for your counter</h2>
+      <p>Buy your billing machine, bill printer, barcode label printer and scanner from us, set up with Sunaar Pro.</p>
+    </div>
+    <div class="hw-tabs" role="tablist" id="hwTabs"></div>
+    <div class="hw-grid" id="hwGrid"></div>
+    <p class="hw-note">Prices may change. Confirm the final price, GST and delivery with us on WhatsApp before you buy. Sunaar Pro prints to receipt and label printers over Bluetooth, USB or WiFi; ask us and we'll confirm a model works with your setup.</p>
   </div>
 </section>
 
@@ -794,5 +809,64 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
 })();
 </script>
 <script src="wabot.js?v=1" defer></script>
+
+<script>
+// Hardware shop. Order = WhatsApp.
+(function(){
+  var NUM='917774051372';
+  var CATS=[['all','All'],['pos','Billing machines'],['bill','Bill printers'],['label','Label printers'],['mobile','Portable printers'],['scan','Barcode scanners']];
+  // [id, name, category, price, tag, specs]
+  var P=[
+    ['psf11','PSF-11','pos',37000,'Tested with Sunaar Pro',['11" HD touch screen, Android 13','8-core, 4 GB RAM + 64 GB','Built-in 80mm printer, NFC','2.4" customer screen, 6400 mAh battery, dual SIM']],
+    ['srs95a-3','SRS95A 3 inch','pos',40000,'',['15.6" touch display','Android 11, 4 GB RAM + 64 GB','Built-in 3" (80mm) printer','Customer display available']],
+    ['srs95a-2','SRS95A 2 inch','pos',39000,'',['15.6" touch display','Android 11, 4 GB RAM + 64 GB','Built-in 2" (58mm) printer','Customer display available']],
+    ['psf80-3','PSF80 3 inch','pos',28000,'',['8" screen, Android 12','3 GB RAM + 16 GB, 4G, WiFi, 2 SIM slots','Built-in 3" printer, 90mm/s','6400 mAh battery, Google certified']],
+    ['psf80-2','PSF80 2 inch','pos',27000,'',['8" screen, Android 12','3 GB RAM + 16 GB, 4G, WiFi, 2 SIM slots','Built-in 2" printer, 58mm/s','6400 mAh battery, Google certified']],
+    ['z93','Z93','pos',20000,'Handheld',['6.5" display, Android 14','3 GB RAM + 32 GB, SIM slot','Built-in 3" printer','2800 mAh battery']],
+    ['z92','Z92','pos',18000,'Handheld',['5.6" display, Android 13','2 GB RAM + 16 GB, SIM slot','Built-in 2" printer','2800 mAh battery']],
+    ['z91','Z91','pos',16000,'Handheld',['5.6" display, Android 12','2 GB RAM + 16 GB, SIM slot','Built-in 2" printer','2800 mAh battery']],
+    ['windows-pos','Windows POS','pos',60000,'Windows',['15" touch display, Windows 10 Pro','Intel i5 (3rd gen), 8 GB RAM, 128 GB SSD','Customer display available']],
+    ['d1-windows','D1 Windows','pos',50000,'Windows',['11.6" HD touch screen, Windows 10','J1800 processor, 4 GB RAM + 64 GB','Built-in 58mm printer']],
+    ['srs710','SRS 710 UEWB','bill',8000,'Auto cut',['80mm receipts, 80mm/s','Auto paper cutter','USB, LAN, WiFi and Bluetooth']],
+    ['kp307','KP307 UEWB','bill',7000,'Auto cut',['80mm receipts, 80mm/s','Auto paper cutter','USB, LAN, WiFi and Bluetooth']],
+    ['58301','58301 3 inch','bill',5500,'Auto cut',['80mm receipts, 90mm/s','Auto paper cutter','USB and Bluetooth']],
+    ['kp306','KP306','bill',5000,'',['80mm receipts, 80mm/s','Manual tear-off','USB and Bluetooth']],
+    ['58201','58201 2 inch','bill',3500,'Auto cut',['58mm receipts, 90mm/s','Auto paper cutter','USB and Bluetooth']],
+    ['kp206','KP206','bill',2500,'',['58mm receipts, 80mm/s','Manual tear-off','USB and Bluetooth']],
+    ['a4-portable','A4 Portable Printer','bill',12000,'A4',['Prints full A4 pages, no ink','670 g, 2200 mAh battery','1000+ sheets per charge','Bluetooth and USB']],
+    ['cd410','CD 410','label',12000,'Barcode labels',['Jewellery tags and labels up to 100mm wide','80mm/s, USB and Bluetooth','One-tap setup in Sunaar Pro (Barcode Labels → Printer)']],
+    ['80b','80B','mobile',4500,'Battery',['Portable 3" printer with battery','Receipts up to 78mm, 80mm/s','USB and Bluetooth']],
+    ['588','588','mobile',2200,'Battery',['Portable 2" printer with battery','Receipts up to 58mm, 80mm/s','USB and Bluetooth']],
+    ['ring-scanner','Ring Scanner','scan',6500,'Bluetooth',['Worn on the finger, hands free','For tablets and phones','Bluetooth, wireless']],
+    ['desktop-scanner','Desktop Scanner','scan',4000,'Hands free',['Sits on the counter, scans by itself','For laptops and PCs','USB cable']],
+    ['2d-wireless-bt','2D Wireless with Bluetooth','scan',3700,'Barcode + QR',['Reads barcodes and QR codes','Battery powered','Wireless dongle + Bluetooth (phones too)']],
+    ['2d-wireless','2D Wireless','scan',3500,'Barcode + QR',['Reads barcodes and QR codes','Battery powered','USB + wireless dongle']],
+    ['1d-wireless','1D Wireless','scan',2500,'',['Reads barcodes','Battery powered','USB + wireless dongle']],
+    ['2d-wired','2D Wired','scan',2000,'Barcode + QR',['Reads barcodes and QR codes','For laptops and PCs','USB cable']],
+    ['1d-wired','1D Wired','scan',1700,'',['Reads barcodes','For laptops, PCs and phones','USB cable']]
+  ];
+  var tabs=document.getElementById('hwTabs'), grid=document.getElementById('hwGrid');
+  if(!tabs||!grid) return;
+  var inr=function(n){return '₹'+n.toLocaleString('en-IN');};
+  var esc=function(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;};
+  grid.innerHTML=P.map(function(p){
+    var msg='Hello Sunaar Pro, I want to buy the '+p[1]+' ('+inr(p[3])+'). Please share the final price with GST and delivery.';
+    return '<article class="hw-card" data-cat="'+p[2]+'">'
+      +'<div class="hw-img"><img src="assets/shop/'+p[0]+'.webp" alt="'+esc(p[1])+'" loading="lazy" width="520" height="520">'+(p[4]?'<span class="hw-tag'+(p[4]==='Tested with Sunaar Pro'?' ok':'')+'">'+esc(p[4])+'</span>':'')+'</div>'
+      +'<div class="hw-body"><h3>'+esc(p[1])+'</h3><ul>'+p[5].map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'
+      +'<div class="hw-foot"><b>'+inr(p[3])+'</b><a class="hw-buy" target="_blank" rel="noopener" href="https://wa.me/'+NUM+'?text='+encodeURIComponent(msg)+'">Order on WhatsApp</a></div></div></article>';
+  }).join('');
+  CATS.forEach(function(c,i){
+    var b=document.createElement('button'); b.type='button'; b.setAttribute('role','tab'); b.dataset.cat=c[0];
+    var n=c[0]==='all'?P.length:P.filter(function(p){return p[2]===c[0];}).length;
+    b.innerHTML=esc(c[1])+' <span>'+n+'</span>'; b.setAttribute('aria-selected', i===0);
+    b.onclick=function(){
+      tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected', x===b);});
+      grid.querySelectorAll('.hw-card').forEach(function(card){card.hidden = c[0]!=='all' && card.dataset.cat!==c[0];});
+    };
+    tabs.appendChild(b);
+  });
+})();
+</script>
 </body>
 </html>
