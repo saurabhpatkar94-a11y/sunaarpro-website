@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=23">
+<link rel="stylesheet" href="styles.css?v=24">
 </head>
 <body>
 
@@ -282,6 +282,15 @@
       <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Customers and udhar khata</h3><p>Every customer's purchases and pending dues in one place, plus loans and pledges.</p></div>
       <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></svg></div><h3>Reports</h3><p>Daily sales, GST collected, stock and payment-mode reports with date filters and export.</p></div>
     </div>
+    <div class="new-head reveal"><span class="new-tag">New</span><h3>New in Sunaar Pro</h3></div>
+    <div class="new-grid">
+      <div class="card new-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 20l2-9h8l2 9"/><path d="M9 11V8a3 3 0 0 1 6 0v3"/></svg></div><h3>Weighing scale to label</h3><p>Connect your digital jewellery scale with a USB or RS-232 cable. When the weight is steady, tap "Use this weight" and print the tag. Typed weights stay possible.</p></div>
+      <div class="card new-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9v6M10 9v6M13 9v6M17 9v6"/></svg></div><h3>Barcode label designer</h3><p>Design your own tags in any size: item name, purity, gross and net weight, HUID, barcode or QR. What you see in the preview is what prints.</p></div>
+      <div class="card new-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 17h10v4H7z"/></svg></div><h3>Works with your label printer</h3><p>Most label printers over Bluetooth, Wi-Fi or USB. One-tap setup for the CD 410, plus an alignment test so tags print straight.</p></div>
+      <div class="card new-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h6"/><path d="m17 15 2 2 4-4"/></svg></div><h3>Labels numbered in order</h3><p>Tag numbers run strictly in sequence, with no gaps or repeats. Print a whole batch in one go.</p></div>
+      <div class="card new-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg></div><h3>Daily backups and a bill bin</h3><p>A backup is saved every day and the last 30 are kept. A deleted bill goes to "Recently deleted", so you can bring it back.</p></div>
+      <div class="card new-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>Everything stays in step</h3><p>A bill marks the piece sold from any screen. Delete a bill and stock, credit notes and points go back; restore it and they return.</p></div>
+    </div>
   </div>
 </section>
 
@@ -471,7 +480,7 @@ const tour = [
  {g:'Settings & devices', items:[
   ['invoice-settings','Invoice settings','Set up your A4 tax invoice and thermal bill: header, design, terms and signature.'],
   ['printers','Printers','Connect A4, thermal and label printers over WiFi, USB or Bluetooth, or use the PSF11 built-in printer.'],
-  ['hardware','Scanners and devices','Plug in a USB or Bluetooth barcode scanner. RFID and weighing scale support are coming soon.'],
+  ['hardware','Scanners and devices','Plug in a USB or Bluetooth barcode scanner, or connect a digital weighing scale for automatic weights on labels. RFID is coming soon.'],
   ['import','Import data','Bring stock, customers, suppliers, girvi and old bills from your old software using Excel or CSV.'],
  ]},
 ];
@@ -537,6 +546,7 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
     ['Diamonds & gems', 'nyyyy'],
     ['Barcode scanner support', 'yyyyy'],
     ['Barcode label design & printing', 'nnyyy'],
+    ['Weighing scale: weight straight onto the label', 'nnyyy'],
     ['Customers', 'yyyyy'],
     ['Udhar khata, cash book', 'nyyyy'],
     ['Girvi & old metal', null],
@@ -563,6 +573,7 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
     ['Sharing, cloud & devices', null],
     ['Thermal & A4 printing', 'yyyyy'],
     ['Local backup file on the device', 'yyyyy'],
+    ['Daily backups (last 30) & recently deleted bills', 'yyyyy'],
     ['Cloud sync & backup', 'nnyyy'],
     ['Send bills & reports on WhatsApp', 'nnyyy'],
     ['Automatic WhatsApp reminders (girvi, schemes, birthdays)', 'nnnss'],
