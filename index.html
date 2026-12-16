@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=19">
+<link rel="stylesheet" href="styles.css?v=21">
 </head>
 <body>
 
@@ -26,11 +26,11 @@
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Sunaar Pro home"><img src="assets/logo-wide.png" alt="Sunaar Pro, Gold Inventory and Smart Billing"></a>
     <nav class="nav-links" id="navlinks">
+      <a href="#hardware">Devices</a>
       <a href="#pricing">Pricing</a>
+      <a href="#sathi" class="nav-sathi">Sunaar Sathi <em>New</em></a>
       <a href="#features">Features</a>
       <a href="#tour">See the app</a>
-      <a href="#sathi">Customer app</a>
-      <a href="#hardware">Hardware</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
       <a class="btn btn-gold" href="#contact">Book a demo</a>
@@ -45,6 +45,7 @@
 <section class="hero hero-saas">
   <div class="wrap hs-grid">
     <div class="hs-copy">
+      <a class="hs-news" href="#sathi"><b>New</b>Sunaar Sathi: your shop in every customer's phone <span aria-hidden="true">→</span></a>
       <span class="hs-badge"><i></i>Jewellery ERP and billing software</span>
       <h1>Gold ERP and billing,<br><span class="accent">made simple.</span></h1>
       <p class="lead">One app to run your whole jewellery shop: billing and GST invoices, stock in grams, girvi, udhar, karigar, schemes and today's gold rates.</p>
@@ -95,6 +96,19 @@
         <figcaption><b>iPhone &amp; iPad</b><span class="soon-tag">Coming soon</span></figcaption>
       </figure>
     </div>
+  </div>
+</section>
+
+<section class="hw" id="hardware">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Hardware</span>
+      <h2>Billing machines and label printer for your counter</h2>
+      <p>Buy your billing machine and barcode label printer from us, set up with Sunaar Pro.</p>
+    </div>
+    <div class="hw-tabs" role="tablist" id="hwTabs"></div>
+    <div class="hw-grid" id="hwGrid"></div>
+    <p class="hw-note">Message us on WhatsApp for prices and delivery. Sunaar Pro prints to receipt and label printers over Bluetooth, USB or WiFi; ask us and we'll confirm a model works with your setup.</p>
   </div>
 </section>
 
@@ -198,46 +212,6 @@
   </div>
 </section>
 
-<section id="features">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Everything your counter needs</span>
-      <h2>Run your whole jewellery shop from one app</h2>
-      <p>Built for Indian jewellers: weights in grams, purity in karats, making charges, wastage and GST worked out for you on every bill.</p>
-    </div>
-    <div class="features">
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Set your own gold rates</h3><p>Set today's 24K, 22K, 18K, 14K, 9K, coin and silver rates once. Every bill and estimate uses them.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M11 8v8M15 8v8M18 8v8"/></svg></div><h3>Fast barcode billing</h3><p>Scan a tag and the item lands on the bill with weight, rate, making, wastage and GST already added.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12a3.5 3.5 0 0 0 .5 7Z"/><path d="m9 15 2 2 4-4"/></svg></div><h3>Cloud sync &amp; backup</h3><p>On Pro and above, your bills, stock and girvi are backed up to the cloud and stay the same on every device. Phone lost or broken? Log in on a new one to get your data back.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>GST invoices</h3><p>Clean A4 tax invoices or 80mm thermal receipts. Print, save as PDF or share on WhatsApp.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><h3>Every payment type</h3><p>Cash, UPI, card or split payment. Take advances, or save a bill as payment pending and mark it paid later.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Stock in grams</h3><p>Gold, silver, diamond and gemstone stock with gross and net weight, purity and HUID. Add a piece in seconds and print its barcode label.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Customers and udhar khata</h3><p>Every customer's purchases and pending dues in one place, plus loans and pledges.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></svg></div><h3>Reports</h3><p>Daily sales, GST collected, stock and payment-mode reports with date filters and export.</p></div>
-    </div>
-  </div>
-</section>
-
-
-<section class="tour" id="tour">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Feature tour</span>
-      <h2>Every feature, explained</h2>
-      <p>Real screens from the latest Sunaar Pro app. Pick a section, then tap a feature to see its screen.</p>
-    </div>
-    <div class="tabs" id="tourTabs" role="tablist"></div>
-    <div class="tour-wrap">
-      <ol class="tour-list" id="tourList"></ol>
-      <div class="tour-view">
-        <div class="tour-frame"><span class="dots"><i></i><i></i><i></i><b id="tourUrl">Sunaar Pro</b></span><img id="tourImg" src="assets/tour/dashboard.webp?v=2" alt="" width="1072" height="748"></div>
-        <div class="tour-caption"><h3 id="tourTitle"></h3><p id="tourDesc"></p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
 <section class="sathi" id="sathi">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -272,17 +246,41 @@
   </div>
 </section>
 
-
-<section class="hw" id="hardware">
+<section id="features">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Hardware</span>
-      <h2>Billing machines and label printer for your counter</h2>
-      <p>Buy your billing machine and barcode label printer from us, set up with Sunaar Pro.</p>
+      <span class="eyebrow">Everything your counter needs</span>
+      <h2>Run your whole jewellery shop from one app</h2>
+      <p>Built for Indian jewellers: weights in grams, purity in karats, making charges, wastage and GST worked out for you on every bill.</p>
     </div>
-    <div class="hw-tabs" role="tablist" id="hwTabs"></div>
-    <div class="hw-grid" id="hwGrid"></div>
-    <p class="hw-note">Message us on WhatsApp for prices and delivery. Sunaar Pro prints to receipt and label printers over Bluetooth, USB or WiFi; ask us and we'll confirm a model works with your setup.</p>
+    <div class="features">
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Set your own gold rates</h3><p>Set today's 24K, 22K, 18K, 14K, 9K, coin and silver rates once. Every bill and estimate uses them.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M11 8v8M15 8v8M18 8v8"/></svg></div><h3>Fast barcode billing</h3><p>Scan a tag and the item lands on the bill with weight, rate, making, wastage and GST already added.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12a3.5 3.5 0 0 0 .5 7Z"/><path d="m9 15 2 2 4-4"/></svg></div><h3>Cloud sync &amp; backup</h3><p>On Pro and above, your bills, stock and girvi are backed up to the cloud and stay the same on every device. Phone lost or broken? Log in on a new one to get your data back.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>GST invoices</h3><p>Clean A4 tax invoices or 80mm thermal receipts. Print, save as PDF or share on WhatsApp.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><h3>Every payment type</h3><p>Cash, UPI, card or split payment. Take advances, or save a bill as payment pending and mark it paid later.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Stock in grams</h3><p>Gold, silver, diamond and gemstone stock with gross and net weight, purity and HUID. Add a piece in seconds and print its barcode label.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Customers and udhar khata</h3><p>Every customer's purchases and pending dues in one place, plus loans and pledges.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></svg></div><h3>Reports</h3><p>Daily sales, GST collected, stock and payment-mode reports with date filters and export.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tour" id="tour">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Feature tour</span>
+      <h2>Every feature, explained</h2>
+      <p>Real screens from the latest Sunaar Pro app. Pick a section, then tap a feature to see its screen.</p>
+    </div>
+    <div class="tabs" id="tourTabs" role="tablist"></div>
+    <div class="tour-wrap">
+      <ol class="tour-list" id="tourList"></ol>
+      <div class="tour-view">
+        <div class="tour-frame"><span class="dots"><i></i><i></i><i></i><b id="tourUrl">Sunaar Pro</b></span><img id="tourImg" src="assets/tour/dashboard.webp?v=2" alt="" width="1072" height="748"></div>
+        <div class="tour-caption"><h3 id="tourTitle"></h3><p id="tourDesc"></p></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -312,7 +310,7 @@
   </div>
 </section>
 
-<section id="contact" style="padding-top:0">
+<section id="contact">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="eyebrow">Talk to us</span>
