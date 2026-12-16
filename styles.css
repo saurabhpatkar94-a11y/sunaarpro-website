@@ -1002,3 +1002,10 @@ footer h4{color:#fff}
 #sathi .sv-plan h3{color:#fff}
 #sathi .sv-plan p{color:#F1DFC0}
 @media (max-width:760px){#sathi .sv-steps{padding-top:16px}}
+/* Sunaar Sathi: big name */
+#sathi .sec-head{max-width:900px}
+.sathi-brand{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,22px);margin-bottom:18px}
+.sathi-brand img{width:clamp(56px,7vw,96px);height:auto;border-radius:24%;box-shadow:0 14px 30px -12px rgba(0,0,0,.6),0 0 0 2px rgba(242,210,122,.5)}
+.sathi-word{font-weight:800;font-size:clamp(3rem,9vw,6.5rem);line-height:1;letter-spacing:-.03em;background:linear-gradient(110deg,#F7E09A 0%,#E9C766 35%,#FFF6D2 50%,#D4AF37 70%,#F2D27A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+#sathi .sec-head h2{font-size:clamp(1.5rem,3vw,2.2rem)}
+@media (max-width:600px){.sathi-brand{flex-direction:column;gap:10px}.sathi-word{font-size:clamp(2.6rem,13vw,3.4rem);white-space:nowrap}}
