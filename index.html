@@ -708,7 +708,7 @@ document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',
   grid.innerHTML=P.map(function(p){
     var msg='Hello Sunaar Pro, I want to buy the '+p[1]+'. Please share the price.';
     return '<article class="hw-card" data-cat="'+p[2]+'">'
-      +'<div class="hw-img"><img src="assets/shop/'+p[0]+'.webp?v=2" alt="'+esc(p[1])+'" loading="lazy" width="520" height="520">'+(p[3]?'<span class="hw-tag'+(p[3]==='Tested with Sunaar Pro'?' ok':'')+'">'+esc(p[3])+'</span>':'')+'</div>'
+      +'<div class="hw-img"><img src="assets/shop/'+p[0]+'.webp?v=3" alt="'+esc(p[1])+'" loading="lazy" width="520" height="520">'+(p[3]?'<span class="hw-tag'+(p[3]==='Tested with Sunaar Pro'?' ok':'')+'">'+esc(p[3])+'</span>':'')+'</div>'
       +'<div class="hw-body"><h3>'+esc(p[1])+'</h3><ul>'+p[4].map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'
       +'<div class="hw-foot"><a class="hw-buy" target="_blank" rel="noopener" href="https://wa.me/'+NUM+'?text='+encodeURIComponent(msg)+'">Ask price on WhatsApp</a></div></div></article>';
   }).join('');
