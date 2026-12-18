@@ -1032,3 +1032,15 @@ footer h4{color:#fff}
   .new-grid::-webkit-scrollbar{display:none}
   .new-grid .new-card{flex:0 0 80%;scroll-snap-align:center;opacity:1;transform:none}
 }
+
+/* feature ticker under the nav */
+.ticker{display:block;overflow:hidden;background:var(--maroon-2);border-top:1px solid rgba(212,175,55,.35);text-decoration:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ticker-track{display:flex;width:max-content;animation:ticker 70s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-set{display:flex;flex-shrink:0}
+.ticker-set span{display:inline-flex;align-items:center;white-space:nowrap;padding:7px 0;font-size:.8rem;font-weight:500;letter-spacing:.02em;color:var(--gold-2)}
+.ticker-set span::after{content:"\2726";margin:0 18px;color:var(--gold);font-size:.7rem}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:760px){.ticker-set span{font-size:.74rem;padding:6px 0}.ticker-set span::after{margin:0 14px}.ticker-track{animation-duration:55s}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation-duration:200s}}
